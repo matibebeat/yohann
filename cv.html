@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Yohann Petit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- En-tête minimaliste -->
+        <header class="header">
+            <div class="header-content">
+                <h1 class="fade-in">Yohann Petit</h1>
+                <p class="subtitle fade-in-delay-1">Assistant Chef de Projet Marketing</p>
+                <p class="subtitle-secondary fade-in-delay-2">Marketing International & Stratégique</p>
+                <div class="contact-info fade-in-delay-3">
+                    <a href="#" class="contact-link">Voisins-le-Bretonneux, France</a>
+                    <span class="separator">•</span>
+                    <a href="https://www.linkedin.com/in/yohann-petit/" target="_blank" class="contact-link">LinkedIn</a>
+                    <span class="separator">•</span>
+                    <a href="#" class="contact-link">Email</a>
+                </div>
+            </div>
+        </header>
+
+        <!-- Navigation rapide -->
+        <nav class="quick-nav">
+            <a href="#about" class="nav-link">À propos</a>
+            <a href="#experience" class="nav-link">Expérience</a>
+            <a href="#education" class="nav-link">Formation</a>
+            <a href="#skills" class="nav-link">Compétences</a>
+            <a href="#certifications" class="nav-link">Certifications</a>
+        </nav>
+
+        <!-- À propos -->
+        <section id="about" class="section">
+            <h2 class="section-title">À Propos</h2>
+            <div class="section-content">
+                <p class="intro-text">
+                    Étudiant en Master Marketing International à ESC Clermont Business School, actuellement en alternance chez Generali
+                    en tant qu'Assistant Chef de Projet Marketing. Spécialisé dans le développement de stratégies marketing innovantes
+                    et l'analyse de données clients pour optimiser les parcours commerciaux.
+                </p>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-number">965</div>
+                        <div class="stat-label">Score TOEIC</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">4+</div>
+                        <div class="stat-label">Ans d'expérience</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">3</div>
+                        <div class="stat-label">Entreprises</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Expérience Professionnelle -->
+        <section id="experience" class="section">
+            <h2 class="section-title">Expérience Professionnelle</h2>
+            <div class="section-content">
+
+                <!-- Generali - Alternance -->
+                <div class="timeline-item" onclick="toggleDetails(this)">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="item-header">
+                            <div class="item-title-group">
+                                <h3>Assistant Chef de Projet Marketing</h3>
+                                <span class="company">Generali</span>
+                            </div>
+                            <div class="item-meta">
+                                <span class="period">Août 2025 - Présent</span>
+                                <span class="type-badge alternance">Alternance</span>
+                            </div>
+                        </div>
+                        <div class="item-details">
+                            <div class="location">Saint-Denis, Île-de-France (Hybride)</div>
+                            <ul class="details-list">
+                                <li>Accompagnement du Responsable Marketing sur le marché des 50 ans et plus</li>
+                                <li>Développement de projets : préparation à la retraite & accompagnement des aidants</li>
+                                <li>Identification de partenaires et services innovants</li>
+                                <li>Veille concurrentielle et analyse de pertinence des offres</li>
+                                <li>Création de contenus marketing et organisation d'événements</li>
+                                <li>Suivi de performance via KPI et reporting</li>
+                            </ul>
+                            <div class="skills-inline">
+                                <span class="skill-tag">Stratégie</span>
+                                <span class="skill-tag">KPI</span>
+                                <span class="skill-tag">Événementiel</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Generali - Stage -->
+                <div class="timeline-item" onclick="toggleDetails(this)">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="item-header">
+                            <div class="item-title-group">
+                                <h3>Stagiaire Marketing</h3>
+                                <span class="company">Generali</span>
+                            </div>
+                            <div class="item-meta">
+                                <span class="period">Mai 2025 - Juillet 2025</span>
+                                <span class="type-badge stage">Stage</span>
+                            </div>
+                        </div>
+                        <div class="item-details">
+                            <div class="location">Saint-Denis, Île-de-France</div>
+                            <ul class="details-list">
+                                <li>Développement d'une plateforme de prévention des risques</li>
+                                <li>Identification des meilleures pratiques de prévention personnalisée</li>
+                                <li>Étude de l'usage de la donnée client comme levier d'activation</li>
+                                <li>Analyse de formats interactifs et d'UX engageante</li>
+                            </ul>
+                            <div class="skills-inline">
+                                <span class="skill-tag">Benchmarking</span>
+                                <span class="skill-tag">Data</span>
+                                <span class="skill-tag">UX</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sanofi -->
+                <div class="timeline-item" onclick="toggleDetails(this)">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="item-header">
+                            <div class="item-title-group">
+                                <h3>International Marketing Assistant</h3>
+                                <span class="company">Sanofi</span>
+                            </div>
+                            <div class="item-meta">
+                                <span class="period">Avril 2024 - Juillet 2024</span>
+                                <span class="type-badge stage">Stage</span>
+                            </div>
+                        </div>
+                        <div class="item-details">
+                            <div class="location">Neuilly-sur-Seine, Île-de-France (Hybride)</div>
+                            <ul class="details-list">
+                                <li>Soutien à l'équipe globale pour les campagnes multinationales</li>
+                                <li>Production de matériel promotionnel et de communication</li>
+                                <li>Analyse des données du marché et reporting</li>
+                                <li>Élaboration d'activités marketing B2C et B2B</li>
+                            </ul>
+                            <div class="skills-inline">
+                                <span class="skill-tag">International</span>
+                                <span class="skill-tag">Communication</span>
+                                <span class="skill-tag">Analyse</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EM'OTORS -->
+                <div class="timeline-item" onclick="toggleDetails(this)">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="item-header">
+                            <div class="item-title-group">
+                                <h3>Vice-président</h3>
+                                <span class="company">EM'OTORS</span>
+                            </div>
+                            <div class="item-meta">
+                                <span class="period">Sept. 2021 - Avril 2024</span>
+                                <span class="type-badge associatif">Associatif</span>
+                            </div>
+                        </div>
+                        <div class="item-details">
+                            <div class="location">Le Havre, Normandie</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Formation -->
+        <section id="education" class="section">
+            <h2 class="section-title">Formation</h2>
+            <div class="section-content">
+
+                <div class="education-card">
+                    <div class="education-header">
+                        <div>
+                            <h3>Master Marketing International</h3>
+                            <p class="school">Clermont School of Business</p>
+                        </div>
+                        <span class="period">2024 - 2026</span>
+                    </div>
+                    <div class="education-tags">
+                        <span class="edu-tag">Anglais</span>
+                        <span class="edu-tag">Marketing</span>
+                    </div>
+                </div>
+
+                <div class="education-card">
+                    <div class="education-header">
+                        <div>
+                            <h3>Bachelor of International Management</h3>
+                            <p class="school">EM Normandie Business School</p>
+                        </div>
+                        <span class="period">2021 - 2024</span>
+                    </div>
+                    <div class="education-tags">
+                        <span class="edu-tag">Management international</span>
+                        <span class="edu-tag">Anglais</span>
+                        <span class="edu-tag">Marketing</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Compétences -->
+        <section id="skills" class="section">
+            <h2 class="section-title">Compétences</h2>
+            <div class="section-content">
+                <div class="skills-container">
+
+                    <div class="skill-group">
+                        <h4 class="skill-category">Marketing</h4>
+                        <div class="skill-bars">
+                            <div class="skill-bar" data-level="90">
+                                <div class="skill-name">Stratégie Marketing</div>
+                                <div class="skill-progress">
+                                    <div class="skill-progress-bar"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar" data-level="85">
+                                <div class="skill-name">Marketing International</div>
+                                <div class="skill-progress">
+                                    <div class="skill-progress-bar"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar" data-level="80">
+                                <div class="skill-name">Marketing Digital</div>
+                                <div class="skill-progress">
+                                    <div class="skill-progress-bar"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-group">
+                        <h4 class="skill-category">Analyse</h4>
+                        <div class="skill-bars">
+                            <div class="skill-bar" data-level="88">
+                                <div class="skill-name">Benchmarking</div>
+                                <div class="skill-progress">
+                                    <div class="skill-progress-bar"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar" data-level="85">
+                                <div class="skill-name">Analyse de données</div>
+                                <div class="skill-progress">
+                                    <div class="skill-progress-bar"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar" data-level="82">
+                                <div class="skill-name">KPI & Reporting</div>
+                                <div class="skill-progress">
+                                    <div class="skill-progress-bar"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skill-group">
+                        <h4 class="skill-category">Soft Skills</h4>
+                        <div class="skill-bars">
+                            <div class="skill-bar" data-level="92">
+                                <div class="skill-name">Communication</div>
+                                <div class="skill-progress">
+                                    <div class="skill-progress-bar"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar" data-level="90">
+                                <div class="skill-name">Adaptabilité</div>
+                                <div class="skill-progress">
+                                    <div class="skill-progress-bar"></div>
+                                </div>
+                            </div>
+                            <div class="skill-bar" data-level="88">
+                                <div class="skill-name">Organisation</div>
+                                <div class="skill-progress">
+                                    <div class="skill-progress-bar"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications -->
+        <section id="certifications" class="section">
+            <h2 class="section-title">Certifications & Langues</h2>
+            <div class="section-content">
+
+                <div class="cert-grid">
+                    <div class="cert-card toeic-card">
+                        <div class="cert-icon">🎓</div>
+                        <h3>TOEIC</h3>
+                        <div class="cert-score">965 / 990</div>
+                        <p class="cert-issuer">ETS - Nov. 2024</p>
+                        <div class="cert-progress-circle">
+                            <svg width="120" height="120">
+                                <circle cx="60" cy="60" r="54" class="progress-bg"></circle>
+                                <circle cx="60" cy="60" r="54" class="progress-fill toeic-progress"></circle>
+                            </svg>
+                            <div class="progress-text">97%</div>
+                        </div>
+                    </div>
+
+                    <div class="cert-card">
+                        <div class="cert-icon">💼</div>
+                        <h3>Digital Marketing</h3>
+                        <p class="cert-issuer">Google Digital Academy</p>
+                        <p class="cert-date">Déc. 2025</p>
+                    </div>
+
+                    <div class="cert-card language-card">
+                        <div class="cert-icon">🌍</div>
+                        <h3>Langues</h3>
+                        <div class="language-list">
+                            <div class="lang-item">
+                                <span class="lang-name">Français</span>
+                                <span class="lang-level">Natif</span>
+                            </div>
+                            <div class="lang-item">
+                                <span class="lang-name">Anglais</span>
+                                <span class="lang-level">C2</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Bouton scroll to top -->
+    <button id="scrollToTop" class="scroll-top" onclick="scrollToTop()">↑</button>
+
+    <script>
+        // Animation des barres de compétences au scroll
+        const observerOptions = {
+            threshold: 0.5,
+            rootMargin: '0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.querySelectorAll('.skill-bar').forEach(bar => {
+                        const level = bar.getAttribute('data-level');
+                        const progressBar = bar.querySelector('.skill-progress-bar');
+                        setTimeout(() => {
+                            progressBar.style.width = level + '%';
+                        }, 100);
+                    });
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.skills-container').forEach(container => {
+            observer.observe(container);
+        });
+
+        // Toggle des détails d'expérience
+        function toggleDetails(element) {
+            const details = element.querySelector('.item-details');
+            const allItems = document.querySelectorAll('.timeline-item');
+
+            // Fermer tous les autres
+            allItems.forEach(item => {
+                if (item !== element) {
+                    item.classList.remove('active');
+                }
+            });
+
+            // Toggle l'élément actuel
+            element.classList.toggle('active');
+        }
+
+        // Smooth scroll pour la navigation
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const target = document.querySelector(link.getAttribute('href'));
+                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+
+                // Mettre à jour le lien actif
+                document.querySelectorAll('.nav-link').forEach(l => l.classList.remove('active'));
+                link.classList.add('active');
+            });
+        });
+
+        // Bouton scroll to top
+        const scrollTopBtn = document.getElementById('scrollToTop');
+
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                scrollTopBtn.classList.add('visible');
+            } else {
+                scrollTopBtn.classList.remove('visible');
+            }
+        });
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // Animation du cercle de progression TOEIC
+        setTimeout(() => {
+            const toeicCircle = document.querySelector('.toeic-progress');
+            if (toeicCircle) {
+                toeicCircle.style.strokeDashoffset = '34'; // 97% de 339
+            }
+        }, 500);
+    </script>
+</body>
+</html>
